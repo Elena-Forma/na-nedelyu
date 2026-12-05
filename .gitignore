@@ -1,0 +1,9 @@
+dist/
+.DS_Store
+.env
+.env.*
+node_modules/
+*.log
+*.local.json
+.supabase/
+supabase/.temp/

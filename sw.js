@@ -1,4 +1,4 @@
-const CACHE='na-nedelyu-v1';
+const CACHE='na-nedelyu-v1.1';
 const FILES=['./','./index.html','./style.css','./app.js','./core.js','./data.js','./cloud.js','./config.js','./manifest.webmanifest','./assets/icon.svg'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)));self.skipWaiting();});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('na-nedelyu-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});

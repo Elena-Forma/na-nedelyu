@@ -39,7 +39,7 @@ node build.mjs
 
 Репозиторий: https://github.com/Elena-Forma/na-nedelyu
 
-В Settings → Pages выбрать **GitHub Actions** как Source. Workflow `.github/workflows/pages.yml` запускает тесты, готовит `dist/` и публикует его. Платный домен не требуется. Все ссылки относительные, поэтому поддерживается адрес вида `https://elena-forma.github.io/na-nedelyu/`.
+В Settings → Pages выбрать **Deploy from a branch**, ветку **main**, папку **/ (root)**. Файл `.nojekyll` отключает обработку Jekyll. Pages публикует статические файлы из корня репозитория. Workflow `.github/workflows/pages.yml` отдельно запускает тесты и проверяет сборку `dist/`. Платный домен не требуется. Все ссылки относительные, поэтому поддерживается адрес вида `https://elena-forma.github.io/na-nedelyu/`.
 
 ## Подключение общей семейной базы
 
